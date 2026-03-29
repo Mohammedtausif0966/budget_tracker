@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Budget Tracker 💰</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>💰 Daily Budget</h1>
+            <div class="budget-display">
+                <span id="spent">$0.00</span>
+                <span id="remaining">$500.00</span>
+            </div>
+            <div class="budget-progress">
+                <div class="budget-bar" id="budgetBar"></div>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <select id="category">
+                    <option value="coffee">☕ Coffee</option>
+                    <option value="food">🍕 Food</option>
+                    <option value="transport">🚗 Transport</option>
+                    <option value="shopping">🛒 Shopping</option>
+                    <option value="entertainment">🎮 Entertainment</option>
+                    <option value="gym">🏋️ Gym</option>
+                    <option value="other">📝 Other</option>
+                </select>
+                <input type="number" id="amount" placeholder="Amount ($)" step="0.01" min="0">
+                <button class="add-btn" onclick="addExpense()">Add Expense</button>
+            </div>
+        </div>
+
+        <div class="expenses-list" id="expensesList">
+            <!-- Expenses appear here -->
+        </div>
+
+        <div class="summary">
+            <span id="budgetStatus">All good! ✅</span>
+            <button class="reset-btn" onclick="resetMonth()">Reset Month</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
